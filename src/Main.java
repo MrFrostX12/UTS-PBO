@@ -85,13 +85,13 @@ public class Main {
 
         // Anggota — Constructor Overloading (2 versi)
         // digit akhir 2 (0–3) → maks 2 buku
-        petugas.daftarkanAnggota(new Anggota("Andi Pratama",   "2023001002"), perpus.getDaftarAnggota());
+        petugas.daftarkanAnggota(new Anggota("Rizky Ridho",   "3337240053"), perpus.getDaftarAnggota());
         // digit akhir 5 (4–6) → maks 3 buku
-        petugas.daftarkanAnggota(new Anggota("Bela Kusuma",    "2023002005"), perpus.getDaftarAnggota());
+        petugas.daftarkanAnggota(new Anggota("Muhammad Rafly",    "3337240056"), perpus.getDaftarAnggota());
         // digit akhir 8 (7–9) → maks 5 buku
-        petugas.daftarkanAnggota(new Anggota("Citra Dewi",     "2023003008"), perpus.getDaftarAnggota());
+        petugas.daftarkanAnggota(new Anggota("Syafa Azzahra",     "3337240059"), perpus.getDaftarAnggota());
         // Overload 1: NIM saja
-        petugas.daftarkanAnggota(new Anggota("2023004004"),                   perpus.getDaftarAnggota());
+        petugas.daftarkanAnggota(new Anggota("333724001"),                   perpus.getDaftarAnggota());
 
         perpus.setAutoSave(true);
         perpus.simpanSekarang();   // simpan data default sekali
